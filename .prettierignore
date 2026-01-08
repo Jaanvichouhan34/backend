@@ -1,0 +1,25 @@
+# environment variables
+.env
+.env.*
+*.env
+
+# dependencies
+node_modules/
+
+# build outputs
+dist/
+build/
+
+# logs
+logs/
+*.log
+
+# coverage
+coverage/
+
+# editor folders
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
